@@ -2,7 +2,6 @@
 # Internal product documents (local-only; do not publish)
 docs/Stello_SBT_BA_Specification_v*.md
 /DESIGN.md
-/AGENTS.md
 /test_snapshots/
 
 # Generated provenance (e.g. deployment/testnet.json) is produced by the
