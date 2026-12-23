@@ -218,4 +218,8 @@ Do not commit real production addresses or secret keys into docs or scripts.
 | `docs/events-and-errors.md` | Events and errors |
 | `docs/regression-security-test-suite.md` | Consolidated regression suite |
 
-`DESIGN.md` and `AGENTS.md` are kept local (gitignored) and are not part of the published repo.
+`DESIGN.md` stays local. Repository instructions are tracked in `AGENTS.md`.
+
+## Contributor guide
+
+[Codex instructions](AGENTS.md) · [Architecture](docs/ARCHITECTURE.md) · [Stack](docs/TECH_STACK.md) · [Development](docs/DEVELOPMENT.md) · [Environment](.env.example)
