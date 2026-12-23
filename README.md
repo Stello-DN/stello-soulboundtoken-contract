@@ -176,4 +176,6 @@ Ensure the CLI can sign as `mint-authority` (identity present / `--auto-sign`). 
 
 Do not commit real production addresses or secret keys into docs or scripts.
 
+## Contributor guide
 
+[Codex instructions](AGENTS.md) · [Architecture](docs/ARCHITECTURE.md) · [Stack](docs/TECH_STACK.md) · [Development](docs/DEVELOPMENT.md) · [Environment](.env.example)
